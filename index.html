@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consensus Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Consensus Lab</h1>
+      <p>Simulate leader election and replicated logs across a fault-prone cluster.</p>
+    </header>
+
+    <section class="layout">
+      <div class="canvas-card">
+        <div class="toolbar">
+          <button id="toggleBtn">Start</button>
+          <button id="electBtn">Force Election</button>
+          <button id="commandBtn">Append Command</button>
+          <button id="randomFailBtn">Random Fail/Recover</button>
+          <button id="resetBtn" class="danger">Reset</button>
+        </div>
+        <canvas id="clusterCanvas" width="1040" height="560" aria-label="Cluster topology"></canvas>
+      </div>
+
+      <aside class="panel">
+        <h2>Cluster State</h2>
+        <div class="stats">
+          <article><span>Current Term</span><strong id="termStat">0</strong></article>
+          <article><span>Leader</span><strong id="leaderStat">-</strong></article>
+          <article><span>Healthy Nodes</span><strong id="healthyStat">0</strong></article>
+          <article><span>Committed Entries</span><strong id="commitStat">0</strong></article>
+        </div>
+
+        <h2>Event Log</h2>
+        <ul id="eventLog" class="event-log"></ul>
+
+        <h2>Replication Table</h2>
+        <div id="replicationTable" class="replication-table"></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
