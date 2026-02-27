@@ -18,3 +18,5 @@ A browser simulation of distributed consensus behavior, including leader electio
 - Demonstrates distributed systems intuition (terms, quorum, leader/follower roles)
 - Shows simulation state management and interactive visualization
 - Communicates system behavior with operational telemetry UI
+
+Review burst seed PR (2026-02-27).
